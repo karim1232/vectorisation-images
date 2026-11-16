@@ -1,0 +1,35 @@
+chat.pbm
+250 140
+880
+
+coq.pbm
+700 720
+5386
+
+elephant.pbm
+800 700
+5344
+
+gymnaste.pbm
+1056 1647
+8784
+
+image_ex_poly.pbm
+4 4
+18
+
+labyrinthe.pbm
+221 201
+44000
+
+lettreZ.pbm
+600 1029
+9396
+
+texte.pbm
+830 300
+8072
+
+tete.pbm
+1252 1252
+8136

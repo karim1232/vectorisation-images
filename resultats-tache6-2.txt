@@ -1,0 +1,35 @@
+image_poly_tache6.pbm
+nombre de contours: 3
+nombre total de segments des contours de l'image initiale (avant simplification): 488
+nombre total de segments des contours de la simplification avec d = 1: 68
+nombre total de segments des contours de la simplification avec d = 2: 44
+
+elephant-gotlib.pbm
+nombre de contours: 313
+nombre total de segments des contours de l'image initiale (avant simplification): 115564
+nombre total de segments des contours de la simplification avec d = 1: 13189
+nombre total de segments des contours de la simplification avec d = 2: 4281
+
+goudyini-A.pbm
+nombre de contours: 258
+nombre total de segments des contours de l'image initiale (avant simplification): 73444
+nombre total de segments des contours de la simplification avec d = 1: 5335
+nombre total de segments des contours de la simplification avec d = 2: 2713
+
+JoaquimHock-LesArbres.pbm
+nombre de contours: 543
+nombre total de segments des contours de l'image initiale (avant simplification): 231284
+nombre total de segments des contours de la simplification avec d = 1: 26572
+nombre total de segments des contours de la simplification avec d = 2: 13090
+
+cheval.pbm
+nombre de contours: 59
+nombre total de segments des contours de l'image initiale (avant simplification): 32002
+nombre total de segments des contours de la simplification avec d = 1: 3157
+nombre total de segments des contours de la simplification avec d = 2: 1381
+
+papillon2.pbm
+nombre de contours: 140
+nombre total de segments des contours de l'image initiale (avant simplification): 18212
+nombre total de segments des contours de la simplification avec d = 1: 1913
+nombre total de segments des contours de la simplification avec d = 2: 1037

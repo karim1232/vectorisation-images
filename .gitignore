@@ -1,0 +1,45 @@
+# Copie en double du rendu
+Rendu_Final_v1/
+
+# Remplacé par le README
+MANUEL.txt
+
+# Tableur de suivi de projet
+*.ods
+
+# Fichiers compilés
+*.o
+test_approx_bezier2
+test_approx_bezier3
+test_calcul_contour
+test_geometrie2d
+test_image
+test_point_segment
+test_point_segment_tests
+test_simplifier_contour
+test_simplifier_contour_bezier2
+test_simplifier_contour_bezier3
+
+# Images de test trop lourdes (> 5 Mo chacune, ~180 Mo au total)
+IMAGES_TEST/baobab.pbm
+IMAGES_TEST/carres_doublement_imbriques_9.pbm
+IMAGES_TEST/cercles.pbm
+IMAGES_TEST/drowning-girl.pbm
+IMAGES_TEST/fleurs.pbm
+IMAGES_TEST/France.pbm
+IMAGES_TEST/gaston_au_lit.pbm
+IMAGES_TEST/gaston_champagne.pbm
+IMAGES_TEST/hamster-jovial.pbm
+IMAGES_TEST/Manara.pbm
+IMAGES_TEST/newton_gotlib.pbm
+IMAGES_TEST/sapin.pbm
+IMAGES_TEST/grande-vague-kanagawa.pbm
+TACHE8_IMAGES/zebres-3000x2250.pbm
+TACHE8_IMAGES/zebres-4000x3000.pbm
+
+# Rapport PDF (noms, groupe, page de garde de l'université)
+Rapport final*.pdf
+
+# Images de test contenant le code du cours
+IMAGES_TEST/MAP*_font_*.pbm
+IMAGES_TEST/map[0-9]*.pbm
